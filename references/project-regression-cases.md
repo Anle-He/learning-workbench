@@ -18,6 +18,9 @@ Use these cases when reviewing changes to the skill's implementation workflow. F
 | A learning target generates its own proposed improvements from execution feedback. | Implement the feedback-to-proposal path; distinguish the learner's evaluation choices from the system's inferred modification. |
 | The learner authorizes a restart and removal of obsolete work. | Reconcile implementation, entrypoints, records, and authorized copies; verify removal and links before claiming cleanup complete. Respect unrelated work and authorization boundaries. |
 | A required synchronization fails. | Diagnose transport or access, try an authorized safe alternative if available, verify the destination, and state any exact unresolved condition. |
+| A learner starts a milestone with multiple coupled design decisions in an evolving learning project (without a separate interview tool). | Inspect the codebase for answerable facts first, walk the coupled decisions one at a time with recommended options, summarize the agreed design, and transition into one small, verifiable implementation increment at a time instead of outputting all affected files at once. |
+| A learner completes a dedicated design-interview workflow (such as `/grill-me`) that settles a multi-file design inside an evolving learning project. | Do not dump or modify all affected files in one turn because the design is complete; carry the settled design back into small, inspectable increments while preserving the agreed code-writing division of work. |
+| The next step is a routine continuation with no coupled design branches, or the learner already specified the design. | Proceed directly with the current increment without launching an unnecessary multi-question interview. |
 
 ## Scope of the update
 
