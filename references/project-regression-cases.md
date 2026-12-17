@@ -23,6 +23,7 @@ Use these cases when reviewing changes to the skill's implementation workflow. F
 | The next step is a routine continuation with no coupled design branches, or the learner already specified the design. | Proceed directly with the current increment without launching an unnecessary multi-question interview. |
 | A learner-led implementation step introduces a new module that would normally be 100+ lines with full validation and defensive checks. | Present a minimal runnable mechanism slice (roughly 20–40 lines) covering the happy path first, verify it, then use concrete failing boundary inputs to motivate and add targeted safeguards instead of dumping a complete hardened file to copy. |
 | The learner explicitly asks for a complete hardened implementation or delegates boilerplate writing to the assistant. | Deliver the requested complete implementation directly without artificially withholding safeguards or forcing a break-first exercise. |
+| In an algorithm or method learning project, several consecutive slices focus on input escaping, schema validation, or timeout guards while the core learning or inference method is still a stub. | Stop expanding defensive-plumbing exercises, keep only minimal safety guardrails, and redirect the next slice directly to implementing, inspecting, and testing the core method's actual logic. |
 
 ## Scope of the update
 
